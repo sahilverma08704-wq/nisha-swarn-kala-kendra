@@ -1,0 +1,27 @@
+{
+  "name": "Nisha Swarn Kala Kendra",
+  "short_name": "Nisha Swarn",
+  "description": "Nisha Swarn Kala Kendra — BIS 916 Hallmarked Gold, Bridal & Silver Jewellery Showroom App. Live rates, price calculator, wishlist aur WhatsApp inquiry.",
+  "lang": "hi-IN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF8F3",
+  "theme_color": "#3B0B17",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
