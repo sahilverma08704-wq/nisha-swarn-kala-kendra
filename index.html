@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nisha Swarn Kala Kendra — Luxury Jewellery Showroom</title>
+  <meta name="description" content="Nisha Swarn Kala Kendra — BIS 916 Hallmarked Gold, Bridal, Diamond & 925 Silver Jewellery Showroom. Aaj ke Gold/Silver rates, price calculator, wishlist aur WhatsApp inquiry." />
+  <meta name="theme-color" content="#3B0B17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Nisha Swarn" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Sticky Header -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <button class="brand" data-nav="home" aria-label="Nisha Swarn Kala Kendra Home">
+          <img src="./assets/icon-192.png" alt="NSK Logo" class="brand-logo" width="40" height="40" />
+          <div class="brand-text">
+            <span class="brand-name">Nisha Swarn</span>
+            <span class="brand-sub">Kala Kendra • BIS 916</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <button class="desktop-nav-link is-active" data-nav="home">Home</button>
+          <button class="desktop-nav-link" data-nav="designs">Designs</button>
+          <button class="desktop-nav-link" data-nav="calculator">Calculator</button>
+          <button class="desktop-nav-link" data-nav="wishlist">Wishlist <span class="nav-pill" id="desk-wish-count" hidden>0</span></button>
+          <button class="desktop-nav-link" data-nav="inquiry">Inquiry <span class="nav-pill nav-pill-gold" id="desk-bag-count" hidden>0</span></button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="rate-chip" id="header-rate-chip" data-nav="calculator" title="Aaj ka 22K Gold Rate">
+            <span class="pulse-dot"></span>
+            <span class="rate-chip-label">22K</span>
+            <strong id="header-22k-rate">₹7,380/g</strong>
+          </button>
+
+          <button class="icon-btn" id="install-btn" title="Phone par App Install karein" aria-label="Install App">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          </button>
+
+          <button class="icon-btn" id="open-settings-btn" title="Shop Settings / Rate Update" aria-label="Settings and Rate Update">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main View Container -->
+    <main class="main-content">
+
+      <!-- ============ VIEW: HOME ============ -->
+      <section class="view is-active" id="view-home" aria-label="Home Showroom">
+        <!-- Hero Banner -->
+        <div class="hero-card">
+          <img src="./assets/hero-banner.jpg" alt="Nisha Swarn Kala Kendra Bridal Gold Collection" class="hero-bg" />
+          <div class="hero-scrim"></div>
+          <div class="hero-body">
+            <span class="hero-eyebrow">निशा स्वर्ण कला केंद्र</span>
+            <h1 class="hero-title">Shuddhata Jo<br/>Har Rishte Ko Chamkaye</h1>
+            <p class="hero-copy">BIS 916 Hallmarked Gold, Bridal Kundan, Diamond aur 925 Silver ke exclusive designs — ab seedha aapke phone par.</p>
+            <div class="hero-actions">
+              <button class="btn btn-gold" data-nav="designs">
+                Designs Dekhein
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <button class="btn btn-glass" id="hero-whatsapp-btn">
+                WhatsApp Order
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="trust-strip">
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>BIS 916 Hallmarked</span>
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>HUID Verified</span>
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>
+            <span>Lifetime Exchange</span>
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <span>Transparent Billing</span>
+          </div>
+        </div>
+
+        <!-- Today's Gold & Silver Rates Card -->
+        <section class="panel rates-panel" aria-label="Today's Gold and Silver Rates">
+          <div class="panel-header">
+            <div>
+              <h2 class="section-title">Aaj ke Gold &amp; Silver Rates</h2>
+              <p class="section-sub">Indicative showroom rates • Updated <span id="rate-updated-at">30 Dec 2026</span></p>
+            </div>
+            <button class="btn-link" id="open-rate-editor-btn">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              Rate Update
+            </button>
+          </div>
+          <div class="rates-grid" id="rates-grid"></div>
+        </section>
+
+        <!-- Quick Category Browse -->
+        <section class="home-section">
+          <div class="section-row">
+            <h2 class="section-title">Category ke Hissab se Dekhein</h2>
+            <button class="btn-link" data-nav="designs">Sabhi Dekhein</button>
+          </div>
+          <div class="category-scroll" id="home-categories"></div>
+        </section>
+
+        <!-- Featured Signature Collection -->
+        <section class="home-section">
+          <div class="section-row">
+            <div>
+              <h2 class="section-title">Signature Collection</h2>
+              <p class="section-sub">Rates ke saath live calculated approx price</p>
+            </div>
+            <button class="btn-link" data-nav="designs">View All</button>
+          </div>
+          <div class="product-grid" id="home-featured-grid"></div>
+        </section>
+
+        <!-- Custom Order & Old Gold Exchange Banner -->
+        <section class="callout-card">
+          <div class="callout-content">
+            <span class="callout-eyebrow">Custom Bridal Order</span>
+            <h3>Apni Pasand ka Design Banwayein</h3>
+            <p>Shadi, engagement ya gift ke liye photo bhejein — hamare karigar aapke budget aur weight ke hisaab se exact HUID jewellery taiyar karenge.</p>
+            <div class="callout-actions">
+              <button class="btn btn-maroon" data-nav="inquiry">Custom Order Inquiry</button>
+              <button class="btn btn-outline-maroon" data-nav="calculator">Price Calculate Karein</button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============ VIEW: DESIGNS (FULL CATALOG) ============ -->
+      <section class="view" id="view-designs" aria-label="Jewellery Catalogue">
+        <div class="page-head">
+          <h1 class="page-title">Hamare Designs</h1>
+          <p class="page-sub" id="catalog-count-label">6 exclusive hallmarked designs</p>
+        </div>
+
+        <div class="search-sort-bar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="search" id="search-input" placeholder="Search: haar, jhumka, mangalsutra, 22K..." autocomplete="off" />
+            <button class="search-clear" id="search-clear" hidden aria-label="Clear search">×</button>
+          </div>
+          <select id="sort-select" class="sort-select" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Kam se Zyada</option>
+            <option value="price-desc">Price: Zyada se Kam</option>
+            <option value="weight-asc">Weight: Halka se Bhari</option>
+            <option value="weight-desc">Weight: Bhari se Halka</option>
+          </select>
+        </div>
+
+        <div class="category-scroll" id="catalog-categories"></div>
+
+        <div class="product-grid" id="catalog-grid"></div>
+        <div class="empty-state" id="catalog-empty" hidden>
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <h3>Koi design nahi mila</h3>
+          <p>Doosra naam ya category try karein, ya apni pasand ka custom design banwane ke liye inquiry bhejein.</p>
+          <button class="btn btn-maroon" id="reset-filters-btn">Filters Reset Karein</button>
+        </div>
+      </section>
+
+      <!-- ============ VIEW: CALCULATOR ============ -->
+      <section class="view" id="view-calculator" aria-label="Jewellery Price Calculator">
+        <div class="page-head">
+          <h1 class="page-title">Smart Price Calculator</h1>
+          <p class="page-sub">Kharidne se pehle metal value, making charge aur 3% GST ka sahi andaza lagayein.</p>
+        </div>
+
+        <div class="calc-layout">
+          <div class="panel calc-form">
+            <div class="field-group">
+              <label class="field-label">Metal &amp; Purity Chunein</label>
+              <div class="segment-group" id="calc-metal-group">
+                <button type="button" class="segment-btn is-active" data-metal="gold22">22K Gold<small>916</small></button>
+                <button type="button" class="segment-btn" data-metal="gold18">18K Gold<small>750</small></button>
+                <button type="button" class="segment-btn" data-metal="gold24">24K Gold<small>999</small></button>
+                <button type="button" class="segment-btn" data-metal="silver925">Silver<small>925</small></button>
+              </div>
+              <p class="field-hint">Current Rate: <strong id="calc-unit-rate">₹7,380 / gram</strong> (<button type="button" class="inline-link" id="calc-edit-rate-btn">Badlein</button>)</p>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="calc-weight">Net Weight (grams mein)</label>
+              <div class="input-with-unit">
+                <input type="number" id="calc-weight" min="0.1" step="0.1" value="10" inputmode="decimal" />
+                <span>g</span>
+              </div>
+              <div class="chip-row" id="weight-chips">
+                <button type="button" class="quick-chip" data-weight="2">2g</button>
+                <button type="button" class="quick-chip" data-weight="5">5g</button>
+                <button type="button" class="quick-chip is-active" data-weight="10">10g</button>
+                <button type="button" class="quick-chip" data-weight="20">20g</button>
+                <button type="button" class="quick-chip" data-weight="40">40g</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="label-row">
+                <label class="field-label" for="calc-making">Making Charges (%)</label>
+                <strong class="making-badge" id="calc-making-label">10%</strong>
+              </div>
+              <input type="range" id="calc-making" min="0" max="25" step="0.5" value="10" class="range-slider" />
+              <div class="range-ticks"><span>0%</span><span>8%</span><span>12%</span><span>18%</span><span>25%</span></div>
+            </div>
+
+            <div class="two-col-fields">
+              <div class="field-group">
+                <label class="field-label" for="calc-stone">Stone / Pearl Charge (₹)</label>
+                <input type="number" id="calc-stone" min="0" step="100" value="0" inputmode="numeric" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="calc-exchange">Old Gold Exchange (₹)</label>
+                <input type="number" id="calc-exchange" min="0" step="500" value="0" inputmode="numeric" />
+              </div>
+            </div>
+          </div>
+
+          <div class="panel estimate-card">
+            <div class="estimate-header">
+              <span class="estimate-tag">Estimated Bill Breakup</span>
+              <div class="estimate-total" id="calc-total">₹0</div>
+              <span class="estimate-sub" id="calc-sub-meta">22K Gold • 10.0g • 10% Making</span>
+            </div>
+
+            <div class="breakup-list" id="calc-breakup"></div>
+
+            <div class="estimate-actions">
+              <button class="btn btn-gold btn-block" id="calc-whatsapp-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                WhatsApp par Estimate Bhejein
+              </button>
+              <button class="btn btn-glass-dark btn-block" id="calc-to-inquiry-btn">Order Inquiry Karein</button>
+            </div>
+            <p class="estimate-disclaimer">* Yeh anumanit (estimated) keemat hai. Final bill showroom ke live rate aur exact weighing ke aadhar par banega.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW: WISHLIST ============ -->
+      <section class="view" id="view-wishlist" aria-label="Wishlist">
+        <div class="page-head row-head">
+          <div>
+            <h1 class="page-title">Pasandida Designs</h1>
+            <p class="page-sub" id="wishlist-count-label">0 saved designs</p>
+          </div>
+          <button class="btn btn-maroon btn-sm" id="wishlist-send-wa-btn" hidden>
+            WhatsApp par Share
+          </button>
+        </div>
+
+        <div class="product-grid" id="wishlist-grid"></div>
+        <div class="empty-state" id="wishlist-empty">
+          <svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <h3>Abhi koi design save nahi hai</h3>
+          <p>Jo jewellery pasand aaye uske dil (heart) icon par tap karein, woh yahan safe rahegi.</p>
+          <button class="btn btn-maroon" data-nav="designs">Designs Explore Karein</button>
+        </div>
+      </section>
+
+      <!-- ============ VIEW: INQUIRY & CONTACT ============ -->
+      <section class="view" id="view-inquiry" aria-label="Order Inquiry and Showroom Contact">
+        <div class="page-head">
+          <h1 class="page-title">Order Inquiry &amp; Sampark</h1>
+          <p class="page-sub">Selected designs ke liye price confirm karein, custom order book karein ya showroom visit schedule karein.</p>
+        </div>
+
+        <div class="inquiry-layout">
+          <div class="inquiry-left">
+            <!-- Selected Designs Bag -->
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2 class="section-title">Inquiry Bag</h2>
+                  <p class="section-sub">Selected designs jinki jaankari chahiye</p>
+                </div>
+                <button class="btn-link" id="clear-bag-btn" hidden>Clear All</button>
+              </div>
+              <div id="bag-list"></div>
+              <div class="bag-empty" id="bag-empty">
+                <p>Bag khali hai — aap bina item select kiye bhi custom design ya appointment inquiry bhej sakte hain.</p>
+                <button class="btn btn-outline-maroon btn-sm" data-nav="designs">Designs Add Karein</button>
+              </div>
+            </div>
+
+            <!-- Showroom Details Card -->
+            <div class="panel shop-card">
+              <h2 class="section-title" id="shop-card-name">Nisha Swarn Kala Kendra</h2>
+              <p class="shop-hindi" id="shop-card-hindi">निशा स्वर्ण कला केंद्र</p>
+              <div class="shop-info-list">
+                <div class="shop-info-row">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span id="shop-card-address">Main Sarafa Bazar, Near Clock Tower, Your City</span>
+                </div>
+                <div class="shop-info-row">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span id="shop-card-timings">Subah 10:30 – Raat 8:30</span>
+                </div>
+                <div class="shop-info-row">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <a id="shop-card-phone" href="tel:+919876543210">+91 98765 43210</a>
+                </div>
+              </div>
+              <div class="shop-quick-actions">
+                <a class="btn btn-maroon btn-sm" id="shop-call-btn" href="tel:+919876543210">Call Showroom</a>
+                <button class="btn btn-outline-maroon btn-sm" id="edit-shop-info-btn">Shop Details Edit</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Inquiry Form -->
+          <div class="panel">
+            <h2 class="section-title">Inquiry Form Bharein</h2>
+            <p class="section-sub">Form submit karke WhatsApp par seedha showroom team se judein.</p>
+            <form id="inquiry-form" class="inquiry-form">
+              <div class="field-group">
+                <label class="field-label" for="inq-name">Aapka Naam *</label>
+                <input type="text" id="inq-name" required placeholder="e.g., Priya Sharma" />
+              </div>
+              <div class="two-col-fields">
+                <div class="field-group">
+                  <label class="field-label" for="inq-phone">Mobile / WhatsApp No. *</label>
+                  <input type="tel" id="inq-phone" required placeholder="10-digit number" pattern="[0-9+\-\s]{10,15}" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="inq-city">Sheher / Area</label>
+                  <input type="text" id="inq-city" placeholder="e.g., Jaipur / Civil Lines" />
+                </div>
+              </div>
+              <div class="two-col-fields">
+                <div class="field-group">
+                  <label class="field-label" for="inq-type">Inquiry Type</label>
+                  <select id="inq-type">
+                    <option value="Ready Stock Price">Ready Stock &amp; Final Price</option>
+                    <option value="Custom Design Order">Custom Design Order</option>
+                    <option value="Bridal Appointment">Bridal Showroom Appointment</option>
+                    <option value="Old Gold Exchange">Old Gold Exchange Valuation</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="inq-date">Visit / Zarurat Date</label>
+                  <input type="date" id="inq-date" />
+                </div>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="inq-notes">Message / Size / Budget Details</label>
+                <textarea id="inq-notes" rows="3" placeholder="e.g., Mujhe bridal haar aur jhumka 40g budget mein dekhna hai..."></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold btn-block">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  Save &amp; WhatsApp par Inquiry Bhejein
+                </button>
+              </div>
+            </form>
+
+            <div class="history-box" id="history-box" hidden>
+              <h3>Pichhli Inquiries (Saved on Device)</h3>
+              <div id="history-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p><strong>Nisha Swarn Kala Kendra</strong> • <span id="footer-tagline">Parampara &amp; Shuddhata ka Bharosa</span></p>
+      <p class="footer-note">Offline-ready Installable Showroom App (PWA) • Prices shown are indicative estimates based on configured rates.</p>
+    </footer>
+
+    <!-- Bottom Mobile Navigation Bar -->
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <button class="bottom-nav-item is-active" data-nav="home">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="bottom-nav-item" data-nav="designs">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M2 9h20"/></svg>
+        <span>Designs</span>
+      </button>
+      <button class="bottom-nav-item" data-nav="calculator">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="16" y1="14" x2="16" y2="14.01"/><line x1="8" y1="18" x2="16" y2="18"/></svg>
+        <span>Calculator</span>
+      </button>
+      <button class="bottom-nav-item" data-nav="wishlist">
+        <div class="nav-icon-wrap">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="nav-badge" id="mob-wish-count" hidden>0</span>
+        </div>
+        <span>Wishlist</span>
+      </button>
+      <button class="bottom-nav-item" data-nav="inquiry">
+        <div class="nav-icon-wrap">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="nav-badge" id="mob-bag-count" hidden>0</span>
+        </div>
+        <span>Inquiry</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Product Detail Modal / Bottom Sheet -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+      <button class="modal-close" id="pm-close" aria-label="Close">×</button>
+      <div class="pm-layout">
+        <div class="pm-media">
+          <img id="pm-image" src="" alt="" />
+          <span class="purity-badge" id="pm-purity"></span>
+        </div>
+        <div class="pm-details">
+          <div class="pm-meta-row">
+            <span class="code-pill" id="pm-code"></span>
+            <span class="stock-pill" id="pm-stock"></span>
+          </div>
+          <h2 id="pm-title"></h2>
+          <p class="pm-sub" id="pm-sub"></p>
+          <p class="pm-desc" id="pm-desc"></p>
+
+          <div class="pm-specs" id="pm-specs"></div>
+
+          <div class="pm-price-box">
+            <div class="pm-price-head">
+              <span>Approx. Total Price (with GST)</span>
+              <strong id="pm-total"></strong>
+            </div>
+            <div class="pm-breakup" id="pm-breakup"></div>
+          </div>
+
+          <div class="pm-actions">
+            <button class="btn btn-gold" id="pm-bag-btn">Inquiry Bag mein Add</button>
+            <button class="btn btn-maroon" id="pm-wa-btn">WhatsApp par Puchein</button>
+            <button class="icon-outline-btn" id="pm-wish-btn" aria-label="Toggle wishlist">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rate & Shop Settings Modal -->
+  <div class="modal-backdrop" id="settings-modal" hidden>
+    <div class="modal-sheet modal-compact" role="dialog" aria-modal="true" aria-labelledby="sm-title">
+      <button class="modal-close" id="sm-close" aria-label="Close">×</button>
+      <h2 id="sm-title" class="modal-heading">Rates &amp; Showroom Settings</h2>
+      <p class="modal-subtext">Apni dukaan ke aaj ke rates aur contact number yahan update karein. Poori app mein prices automatically update ho jayenge.</p>
+
+      <form id="settings-form" class="settings-form">
+        <div class="settings-section-title">Gold &amp; Silver Rates (₹ per gram)</div>
+        <div class="two-col-fields">
+          <div class="field-group">
+            <label class="field-label" for="set-gold24">24K Gold (999) / g</label>
+            <input type="number" id="set-gold24" min="100" step="1" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="set-gold22">22K Gold (916) / g</label>
+            <input type="number" id="set-gold22" min="100" step="1" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="set-gold18">18K Gold (750) / g</label>
+            <input type="number" id="set-gold18" min="100" step="1" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="set-silver">925 Silver / g</label>
+            <input type="number" id="set-silver" min="1" step="0.5" required />
+          </div>
+        </div>
+
+        <div class="settings-section-title">Showroom Contact Details</div>
+        <div class="two-col-fields">
+          <div class="field-group">
+            <label class="field-label" for="set-phone">Phone Number</label>
+            <input type="text" id="set-phone" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="set-wa">WhatsApp No. (with 91)</label>
+            <input type="text" id="set-wa" required placeholder="919876543210" />
+          </div>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="set-address">Showroom Address</label>
+          <input type="text" id="set-address" required />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="set-timings">Timings</label>
+          <input type="text" id="set-timings" required />
+        </div>
+
+        <div class="modal-btn-row">
+          <button type="button" class="btn btn-outline-maroon" id="reset-defaults-btn">Reset Defaults</button>
+          <button type="submit" class="btn btn-gold">Save &amp; Update App</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Install Guide Modal (for iOS / browsers without native prompt) -->
+  <div class="modal-backdrop" id="install-modal" hidden>
+    <div class="modal-sheet modal-compact" role="dialog" aria-modal="true" aria-labelledby="im-title">
+      <button class="modal-close" id="im-close" aria-label="Close">×</button>
+      <div class="install-hero">
+        <img src="./assets/icon-192.png" alt="Nisha Swarn Icon" width="68" height="68" />
+        <h2 id="im-title">Nisha Swarn App Install Karein</h2>
+        <p>Apne phone ki home screen par icon add karein — fast aur offline bhi khulega!</p>
+      </div>
+      <div class="install-steps">
+        <div class="install-step">
+          <strong>Android (Chrome):</strong>
+          <span>Top-right menu <b>⋮</b> par tap karein → <b>"Add to Home screen"</b> ya <b>"Install app"</b> chunein.</span>
+        </div>
+        <div class="install-step">
+          <strong>iPhone (Safari):</strong>
+          <span>Neeche <b>Share</b> button par tap karein → <b>"Add to Home Screen"</b> chunein.</span>
+        </div>
+      </div>
+      <button class="btn btn-maroon btn-block" id="im-ok-btn">Samajh Gaya</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
