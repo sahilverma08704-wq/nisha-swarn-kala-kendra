@@ -8,7 +8,7 @@
 
   const STORAGE_KEYS = {
     rates: 'nsk_rates_v1',
-    shop: 'nsk_shop_v1',
+    shop: 'nsk_shop_v2',
     wishlist: 'nsk_wishlist_v1',
     bag: 'nsk_bag_v1',
     history: 'nsk_inquiries_v1'
@@ -158,16 +158,33 @@
   // ---------- Renderers ----------
   function renderHeaderAndShop() {
     const r22 = Number(state.rates.gold22) || 0;
+    const owner = state.shop.owner || defaults.shop.owner;
+    const mapUrl = state.shop.mapUrl || defaults.shop.mapUrl;
+    const telClean = String(state.shop.phone || '').replace(/\s+/g, '');
+
     document.getElementById('header-22k-rate').textContent = `${formatINR(r22)}/g`;
     document.getElementById('rate-updated-at').textContent = state.rates.updatedAt || 'Today';
 
     document.getElementById('shop-card-name').textContent = state.shop.name;
     document.getElementById('shop-card-hindi').textContent = state.shop.hindiName || 'निशा स्वर्ण कला केंद्र';
+    document.getElementById('shop-card-owner').textContent = owner;
     document.getElementById('shop-card-address').textContent = state.shop.address;
     document.getElementById('shop-card-timings').textContent = state.shop.timings;
+
+    document.getElementById('home-owner-name').textContent = owner;
+    document.getElementById('home-shop-address').textContent = state.shop.address;
+    const homePhone = document.getElementById('home-shop-phone');
+    homePhone.textContent = `Mob: ${state.shop.phone}`;
+    homePhone.href = `tel:${telClean}`;
+    document.getElementById('home-call-btn').href = `tel:${telClean}`;
+    document.getElementById('home-map-btn').href = mapUrl;
+    document.getElementById('shop-map-btn').href = mapUrl;
+
+    document.getElementById('footer-owner').textContent = owner;
+    document.getElementById('footer-phone').textContent = state.shop.phone;
+    document.getElementById('footer-address').textContent = state.shop.address;
     document.getElementById('footer-tagline').textContent = state.shop.tagline || defaults.shop.tagline;
 
-    const telClean = String(state.shop.phone || '').replace(/\s+/g, '');
     const phoneEl = document.getElementById('shop-card-phone');
     phoneEl.textContent = state.shop.phone;
     phoneEl.href = `tel:${telClean}`;
@@ -510,9 +527,11 @@
     document.getElementById('set-gold22').value = state.rates.gold22;
     document.getElementById('set-gold18').value = state.rates.gold18;
     document.getElementById('set-silver').value = state.rates.silver925;
+    document.getElementById('set-owner').value = state.shop.owner || defaults.shop.owner;
     document.getElementById('set-phone').value = state.shop.phone;
     document.getElementById('set-wa').value = state.shop.whatsapp;
     document.getElementById('set-address').value = state.shop.address;
+    document.getElementById('set-map-url').value = state.shop.mapUrl || defaults.shop.mapUrl;
     document.getElementById('set-timings').value = state.shop.timings;
     document.getElementById('settings-modal').hidden = false;
   }
@@ -681,9 +700,11 @@
       };
       state.shop = {
         ...state.shop,
+        owner: document.getElementById('set-owner').value.trim() || defaults.shop.owner,
         phone: document.getElementById('set-phone').value.trim() || defaults.shop.phone,
         whatsapp: document.getElementById('set-wa').value.trim() || defaults.shop.whatsapp,
         address: document.getElementById('set-address').value.trim() || defaults.shop.address,
+        mapUrl: document.getElementById('set-map-url').value.trim() || defaults.shop.mapUrl,
         timings: document.getElementById('set-timings').value.trim() || defaults.shop.timings
       };
       saveJSON(STORAGE_KEYS.rates, state.rates);
