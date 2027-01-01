@@ -8,10 +8,14 @@ window.NSK_DEFAULTS = {
   shop: {
     name: 'Nisha Swarn Kala Kendra',
     hindiName: 'निशा स्वर्ण कला केंद्र',
+    owner: 'Pro. Jitendra Verma',
+    ownerPhoto: './assets/owner.jpg',
     tagline: 'Parampara & Shuddhata ka Bharosa',
-    phone: '+91 98765 43210',
-    whatsapp: '919876543210',
-    address: 'Main Sarafa Bazar, Near Clock Tower, Your City',
+    phone: '+91 88741 80230',
+    whatsapp: '918874180230',
+    address: 'Sonari Gali, Bhingari Bazar, Bhatpar Rani Road, Deoria (U.P.)',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Sonari+Gali+Bhingari+Bazar+Bhatpar+Rani+Road+Deoria+Uttar+Pradesh',
+    mapEmbedUrl: 'https://maps.google.com/maps?q=Bhingari+Bazar+Bhatpar+Rani+Road+Deoria+Uttar+Pradesh&t=&z=15&ie=UTF8&iwloc=&output=embed',
     timings: 'Subah 10:30 – Raat 8:30 (Somwar se Ravivar)',
     email: 'contact@nishaswarn.example'
   },
