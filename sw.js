@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nisha-swarn-v2';
+const CACHE_NAME = 'nisha-swarn-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -13,7 +13,8 @@ const APP_SHELL = [
   './assets/bangles.jpg',
   './assets/mangalsutra.jpg',
   './assets/ring.jpg',
-  './assets/payal.jpg'
+  './assets/payal.jpg',
+  './assets/owner.jpg'
 ];
 
 self.addEventListener('install', (event) => {
